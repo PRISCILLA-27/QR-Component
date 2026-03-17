@@ -1,0 +1,5 @@
+body{
+    height: 100vh;
+    background-image: linear-gradient(rgb(208, 210, 254), rgb(218, 226, 249));
+    line-height: 1.5;
+}
